@@ -1,0 +1,22 @@
+# Entorno virtual
+venv/
+env/
+
+# Sesión guardada de Playwright (MUY IMPORTANTE ignorar esto)
+state.json
+
+# Archivos de entorno (si usan datos personales)
+.env
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Imágenes de referencia del usuario (opcional, para no pesar el repo)
+imagens de referencia/
+
+# Logs de ejecución y depuración
+logs/
+run.log
+run.err
